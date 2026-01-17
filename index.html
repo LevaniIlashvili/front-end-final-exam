@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieHub | აღმოაჩინე ფილმები</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__logo">
+          <h1>MovieHub</h1>
+        </div>
+        <ul class="nav__menu" id="nav-menu">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active">მთავარი</a>
+          </li>
+          <li class="nav__item">
+            <a href="#movies" class="nav__link">ფილმები</a>
+          </li>
+          <li class="nav__item">
+            <a href="#series" class="nav__link">სერიალები</a>
+          </li>
+        </ul>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container">
+          <div class="hero__content">
+            <h2 class="hero__title">გვიხარია თქვენი ვიზიტი</h2>
+            <p class="hero__description">
+              აღმოაჩინეთ საუკეთესო ფილმები და სერიალები ერთ სივრცეში
+            </p>
+            <div class="hero__search">
+              <input
+                type="text"
+                id="search-input"
+                placeholder="მოძებნეთ ფილმი..."
+                class="search__input"
+              />
+              <button id="search-btn" class="btn btn--primary">მოძებნა</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="movies">
+        <div class="container">
+          <h2 class="section__title">პოპულარული ფილმები</h2>
+          <div class="movies__grid" id="movies-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="series">
+        <div class="container">
+          <h2 class="section__title">რეკომენდებული სერიალები</h2>
+          <div class="series__grid" id="series-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">&copy; 2024 MovieHub. ყველა უფლება დაცულია.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

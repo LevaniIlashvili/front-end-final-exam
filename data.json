@@ -1,0 +1,118 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Interstellar",
+      "year": 2014,
+      "rating": 8.6,
+      "description": "A science fiction film about space travel and time exploration.",
+      "image": "https://picsum.photos/seed/interstellar/400/600"
+    },
+    {
+      "id": 2,
+      "title": "Inception",
+      "year": 2010,
+      "rating": 8.8,
+      "description": "A psychological thriller about the architecture of dreams.",
+      "image": "https://picsum.photos/seed/inception/400/600"
+    },
+    {
+      "id": 3,
+      "title": "The Prestige",
+      "year": 2006,
+      "rating": 8.5,
+      "description": "A drama about the intense rivalry between two stage magicians.",
+      "image": "https://picsum.photos/seed/prestige/400/600"
+    },
+    {
+      "id": 4,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "rating": 9.0,
+      "description": "A superhero film focused on Batman's conflict with the Joker.",
+      "image": "https://picsum.photos/seed/darkknight/400/600"
+    },
+    {
+      "id": 5,
+      "title": "Forrest Gump",
+      "year": 1994,
+      "rating": 8.8,
+      "description": "A drama following the life story of an extraordinary man.",
+      "image": "https://picsum.photos/seed/forrestgump/400/600"
+    },
+    {
+      "id": 6,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "rating": 9.3,
+      "description": "A powerful drama about hope and prison escape.",
+      "image": "https://picsum.photos/seed/shawshank/400/600"
+    },
+    {
+      "id": 7,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "rating": 8.9,
+      "description": "A crime masterpiece with intertwining stories.",
+      "image": "https://picsum.photos/seed/pulpfiction/400/600"
+    },
+    {
+      "id": 8,
+      "title": "Fight Club",
+      "year": 1999,
+      "rating": 8.8,
+      "description": "A psychological drama about an underground fight society.",
+      "image": "https://picsum.photos/seed/fightclub/400/600"
+    }
+  ],
+  "series": [
+    {
+      "id": 1,
+      "title": "Game of Thrones",
+      "year": 2011,
+      "rating": 9.3,
+      "description": "A fantasy epic about the struggle for the Iron Throne.",
+      "image": "https://picsum.photos/seed/gameofthrones/400/600"
+    },
+    {
+      "id": 2,
+      "title": "Breaking Bad",
+      "year": 2008,
+      "rating": 9.5,
+      "description": "A crime drama about a teacher turned drug kingpin.",
+      "image": "https://picsum.photos/seed/breakingbad/400/600"
+    },
+    {
+      "id": 3,
+      "title": "Stranger Things",
+      "year": 2016,
+      "rating": 8.7,
+      "description": "A science fiction series involving supernatural mysteries.",
+      "image": "https://picsum.photos/seed/strangerthings/400/600"
+    },
+    {
+      "id": 4,
+      "title": "Chernobyl",
+      "year": 2019,
+      "rating": 9.4,
+      "description": "A historical drama about the nuclear power plant disaster.",
+      "image": "https://picsum.photos/seed/chernobyl/400/600"
+    },
+    {
+      "id": 5,
+      "title": "The Sopranos",
+      "year": 1999,
+      "rating": 9.2,
+      "description": "A crime drama centered on a mob boss and his family.",
+      "image": "https://picsum.photos/seed/sopranos/400/600"
+    },
+    {
+      "id": 6,
+      "title": "Vikings",
+      "year": 2013,
+      "rating": 8.5,
+      "description": "A historical drama following the raids of legendary Vikings.",
+      "image": "https://picsum.photos/seed/vikings/400/600"
+    }
+  ]
+}
